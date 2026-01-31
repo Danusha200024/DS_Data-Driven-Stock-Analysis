@@ -1,0 +1,7 @@
+pandas
+pyyaml
+matplotlib
+seaborn
+streamlit
+sqlalchemy
+psycopg2-binary
